@@ -1,0 +1,15 @@
+name: TitanLeapBlades
+version: ${version}
+main: com.modforge.titanleapblades.TitanLeapBladesPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable OP leap blades with dash movement and slam shockwaves.
+commands:
+  titanblades:
+    description: Gives the player a pair of Titan Leap Blades.
+    usage: /titanblades
+    permission: titanleapblades.give
+permissions:
+  titanleapblades.give:
+    description: Allows giving Titan Leap Blades.
+    default: op
