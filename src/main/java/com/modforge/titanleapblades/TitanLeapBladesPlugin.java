@@ -11,8 +11,8 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.Sound;
 import org.bukkit.command.Command;
+import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
-import org.bukkit.command.TabExecutor;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
@@ -30,7 +30,7 @@ import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.util.Vector;
 
-public final class TitanLeapBladesPlugin extends JavaPlugin implements Listener, TabExecutor {
+public final class TitanLeapBladesPlugin extends JavaPlugin implements Listener, CommandExecutor {
     private static final long LEAP_COOLDOWN_MS = 4_000;
     private static final long SLAM_WINDOW_MS = 2_800;
     private static final double SLAM_RADIUS = 4.5;
